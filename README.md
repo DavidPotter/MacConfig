@@ -443,7 +443,7 @@ machine or on select machines depending on their use.
 | [AccessMenuBarApps](http://www.ortisoft.de/en/accessmenubarapps/)                     | Gives access to all menu bar apps                        |
 | [BoringNotch](https://theboring.name)                                                 | Makes the notch useful                                   |
 | [Duet](https://www.duetdisplay.com)                                                   | App to use attached iOS device as screen                 |
-| [Fanny for macOS](https://www.fannywidget.com)                                        | Notification Center Widget/Menu Bar app to monitor fans  |
+| [Fanny](https://www.fannywidget.com)                                                  | Menu bar app to monitor fan speeds and temperatures      |
 | [GrandPerspective](https://grandperspectiv.sourceforge.net)                           | Disk space visualizer                                    |
 | [Intel Power Gadget](https://software.intel.com/en-us/articles/intel-power-gadget-20) | Power usage monitoring tool                              |
 | [\*iStat Menus](https://bjango.com/mac/istatmenus/)                                   | System monitor for the menubar                           |
